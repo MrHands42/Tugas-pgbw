@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Web Pertama</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Game Web Pertama</h1>
+  <canvas id="gameCanvas" width="800" height="500"></canvas>
+  <script>
+const canvas = document.getElementById("gameCanvas");
+const ctx = canvas.getContext("2d");
+
+ctx.fillStyle = "cyan";
+ctx.fillRect(100, 100, 40, 40);
+
+ctx.fillStyle = "yellow";
+ctx.fillRect(300, 200, 30, 30);
+
+ctx.fillStyle = "red";
+ctx.fillRect(500, 350, 50, 50);
+
+ctx.fillStyle = "lime";
+ctx.fillRect(650, 80, 35, 35);
+  </script>
+</body>
+</html>
